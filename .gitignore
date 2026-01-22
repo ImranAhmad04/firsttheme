@@ -1,0 +1,26 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# WordPress core (if theme is in wp-content/themes/)
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
